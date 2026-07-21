@@ -18,7 +18,7 @@ const defaultSettings: Settings = {
   dailySummary: "morning",
 };
 
-function parseSettings(raw: string | null): Settings {
+export function parseSettings(raw: string | null): Settings {
   if (!raw) {
     return defaultSettings;
   }
