@@ -65,7 +65,7 @@ const SettingForm = () => {
         fontFamily: "Arial, sans-serif",
       }}
     >
-      <h1>Application Settings</h1>
+      <h1> Settings Form</h1>
       <form onSubmit={handleSubmit}>
         <label style={{ display: "block", marginBottom: 16 }}>
           <span style={{ display: "block", marginBottom: 8 }}>Username</span>
